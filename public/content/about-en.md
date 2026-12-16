@@ -74,7 +74,7 @@ sections:
       **international professional events**
 
 
-      Tallinn Music Week 2021–2026 | WOMEX 2019, 2021–2023, 2025 | European Folk Network Conference 2024 (Kaustinen) | Budapest RITMO 2024 | by:Larm (Oslo) 2023 – Music Finland export trip | Folkelarm 2022 & Music Finland export trip (Oslo), Folkelarm 2024 | Music x Media 2021-2023 (Tampere) | Folk Alliance: Folk Unlocked Virtual Conference 2021
+      \#musictech at SLUSH 2026 | Riga Music Week 2016 | Tallinn Music Week 2021–2026 | WOMEX 2019, 2021–2023, 2025 | European Folk Network Conference 2024 (Kaustinen) | Budapest RITMO 2024 | by:Larm (Oslo) 2023 – Music Finland export trip | Folkelarm 2022 & Music Finland export trip (Oslo), Folkelarm 2024 | Music x Media 2021-2023 (Tampere) | Folk Alliance: Folk Unlocked Virtual Conference 2021
 
 
       **professional associations**
