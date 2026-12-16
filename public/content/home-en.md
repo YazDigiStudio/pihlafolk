@@ -22,9 +22,13 @@ ctaButton2Text: about pihla folk
 ctaButton2Link: /tietoa
 sections:
   - imagePosition: right
-    header: ""
-    text: ""
-    image: ""
-    photographer: ""
+    header: latest
+    text: >-
+      ## ***Happy Holidays, Christmas & New Year 2027!***
+
+
+      **[Feast by the Ilona Korhonen Ensemble](https://pihlafolk.netlify.app/tuotannot?lang=en) is coming, and the first photos perfectly set the right mood...**
+    image: /uploads/instapostaus1.jpg
+    photographer: Tatu Rouvinen
 subtitle: pioneering folk music and traditions since 2002
 ---
