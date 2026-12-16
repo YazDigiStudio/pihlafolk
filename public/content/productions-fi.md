@@ -2,7 +2,7 @@
 ongoing:
   title: käynnissä olevat
   productions:
-    - photographer: Maarit Kytöharju
+    - photographer: Tatu Rouvinen
       status: ongoing
       additionalInfo:
         title: Rahoittajat
@@ -12,7 +12,7 @@ ongoing:
       type: performance
       link: " "
       id: piot
-      image: /uploads/productions/piot.jpg
+      image: /uploads/instapostaus1.jpg
       description: >-
         *Piot* kuvaa itämerensuomalaisten kansojen tekstien pohjalta
         riemukkaiden juhlien viettoa. Teos on itsessään pienet juhlat, pidot,
