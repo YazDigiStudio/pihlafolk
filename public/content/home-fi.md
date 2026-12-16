@@ -36,7 +36,7 @@ sections:
 
 
       ## ***& uutta vuotta 2027!***
-    image: /uploads/instapostaus1.jpg
+    image: ""
     maxTextLength: 3000
     photographer: Tatu Rouvinen
 subtitle: kansanmusiikin ja -perinteen pioneeri vuodesta 2002
