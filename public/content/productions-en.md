@@ -14,15 +14,14 @@ ongoing:
       id: piot
       image: /uploads/instapostaus1.jpg
       description: >-
-        Piot \[Feast] depicts joyful celebrations based on texts from the
-        Baltic-Finnic peoples. The work itself is a small celebration, a feast -
-        while at the same time it is a grand celebration of the female voice.
-        Dedicated to folk music, the versatile musician, Doctor of Music, Docent
-        of Folk Music, and Artist Professor Ilona Korhonen has composed and
-        arranged a female choir work that remains faithful to traditional song
-        styles and heritage texts of the Baltic-Finnic region. The piece
-        resonates with the bone-shaking power characteristic of the
-        Baltic-Finnic vocal tradition.
+        Piot \[Feast] depicts joyful celebrations based on texts from the Finnic
+        peoples. The work itself is a small celebration, a feast - while at the
+        same time it is a grand celebration of the female voice. Dedicated to
+        folk music, the versatile musician, Doctor of Music, Docent of Folk
+        Music, and Artist Professor Ilona Korhonen has composed and arranged a
+        female choir work that remains faithful to traditional song styles and
+        heritage texts of the Finnic region. The piece resonates with the
+        bone-shaking power characteristic of the Finnic vocal tradition.
 
 
         All singers in the ensemble are professional musicians and folk singers holding Master's and Doctoral degrees in music: Hanni Autere, Juulia Björn, Charlotta Hagfors, Emilia Kallonen, Amanda Kauranne, Ilona Korhonen, Emmi Kuittinen, Pia Rask, Ulla Silvennoinen, Anni Tolvanen, Mira Törmälä
