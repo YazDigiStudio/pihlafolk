@@ -23,10 +23,13 @@ ctaButton2Text: tietoa pihla folkista
 ctaButton2Link: /tietoa
 sections:
   - imagePosition: right
-    header: ""
-    text: ""
-    image: ""
+    header: ajankohtaista
+    text: |-
+      Ilona Korhonen Ensemblen pitopöytä on valmistussa...
+
+      Iloista juhla-aikaa, joulua & uutta vuotta 2027!
+    image: /uploads/instapostaus1.jpg
     maxTextLength: 3000
-    photographer: ""
+    photographer: Tatu Rouvinen
 subtitle: kansanmusiikin ja -perinteen pioneeri vuodesta 2002
 ---
