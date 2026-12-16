@@ -29,14 +29,14 @@ sections:
 
 
 
-      **[Ilona Korhonen Ensemblen](https://pihlafolk.netlify.app/tuotannot) pitopöytä on valmistumassa...**
+      **[Ilona Korhonen Ensemblen Piot](https://pihlafolk.netlify.app/tuotannot) on valmistumassa...**
 
 
       ## ***Iloista juhla-aikaa, joulua***
 
 
       ## ***& uutta vuotta 2027!***
-    image: ""
+    image: /uploads/instapostaus1.jpg
     maxTextLength: 3000
     photographer: Tatu Rouvinen
 subtitle: kansanmusiikin ja -perinteen pioneeri vuodesta 2002
