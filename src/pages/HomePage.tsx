@@ -13,7 +13,7 @@ import { PIHLA_FOLK_PALETTE } from '../styles/colorPalettes';
 
 interface HomeSection {
   header?: string;
-  text: string;
+  text?: string; // CMS can save sections without text
   image?: string;
   photographer?: string;
   imagePosition?: 'left' | 'right';
@@ -55,7 +55,11 @@ interface HomeContent {
  * - Optional additional sections below
  */
 
-const truncateText = (text: string, maxLength: number): string => {
+const truncateText = (
+  text: string | undefined,
+  maxLength: number
+): string => {
+  if (!text) return '';
   if (text.length <= maxLength) return text;
   return text.substring(0, maxLength).trim() + '...';
 };
@@ -373,7 +377,10 @@ export const HomePage: React.FC = () => {
             </div>
 
             {/* Additional Sections */}
-            {data.sections && data.sections.map((section, index) => {
+            {/* Skip completely empty sections (CMS may save blank items) */}
+            {data.sections && data.sections
+              .filter((section) => section.header || section.text || section.image)
+              .map((section, index) => {
             const hasImage = !!section.image;
             const imagePosition = section.imagePosition || 'left';
             const maxLength = section.maxTextLength || (hasImage ? 800 : 10000);

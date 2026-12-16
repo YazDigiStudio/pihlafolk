@@ -30,6 +30,5 @@ sections:
       **[Feast by the Ilona Korhonen Ensemble](https://pihlafolk.netlify.app/tuotannot?lang=en) is coming, and the first photos perfectly set the right mood...**
     image: /uploads/instapostaus1.jpg
     photographer: Tatu Rouvinen
-  - imagePosition: right
 subtitle: pioneering folk music and traditions since 2002
 ---
