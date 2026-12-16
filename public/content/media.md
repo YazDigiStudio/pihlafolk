@@ -26,6 +26,9 @@ sections:
       - image: /uploads/media/carousel/carousel-5.jpg
         alt: Mari Pääkkönen
         photographer: Erlend Štaub
+      - image: /uploads/instapostaus1.jpg
+        alt: "Ilona Korhonen Ensemble: Piot"
+        photographer: Tatu Rouvinen
   - type: audio
     audioFiles: []
   - type: videos
