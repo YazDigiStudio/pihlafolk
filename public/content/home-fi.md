@@ -27,15 +27,19 @@ sections:
     text: >-
       
 
-      [Ilona Korhonen Ensemblen](https://pihlafolk.netlify.app/tuotannot) pitopöytä on valmistumassa...
 
 
 
 
-      ## **Iloista juhla-aikaa, joulua**
+      **[Ilona Korhonen Ensemblen](https://pihlafolk.netlify.app/tuotannot) pitopöytä on valmistumassa...**
 
 
-      ## **& uutta vuotta 2027!**
+
+
+      ## ***Iloista juhla-aikaa, joulua***
+
+
+      ## ***& uutta vuotta 2027!***
     image: /uploads/instapostaus1.jpg
     maxTextLength: 3000
     photographer: Tatu Rouvinen
