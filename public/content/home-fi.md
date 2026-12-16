@@ -24,10 +24,18 @@ ctaButton2Link: /tietoa
 sections:
   - imagePosition: right
     header: ajankohtaista
-    text: |-
-      Ilona Korhonen Ensemblen pitopöytä on valmistussa...
+    text: >-
+      
 
-      Iloista juhla-aikaa, joulua & uutta vuotta 2027!
+      [Ilona Korhonen Ensemblen](https://pihlafolk.netlify.app/tuotannot) pitopöytä on valmistumassa...
+
+
+
+
+      ## **Iloista juhla-aikaa, joulua**
+
+
+      ## **& uutta vuotta 2027!**
     image: /uploads/instapostaus1.jpg
     maxTextLength: 3000
     photographer: Tatu Rouvinen
