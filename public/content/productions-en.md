@@ -2,7 +2,7 @@
 ongoing:
   title: ongoing
   productions:
-    - photographer: Maarit Kytöharju
+    - photographer: Tatu Rouvinen
       status: ongoing
       additionalInfo:
         title: Funding
@@ -12,7 +12,7 @@ ongoing:
       type: performance
       link: " "
       id: piot
-      image: /uploads/productions/piot.jpg
+      image: /uploads/instapostaus1.jpg
       description: >-
         Piot \[Feast] depicts joyful celebrations based on texts from the
         Baltic-Finnic peoples. The work itself is a small celebration, a feast -
@@ -28,7 +28,7 @@ ongoing:
         All singers in the ensemble are professional musicians and folk singers holding Master's and Doctoral degrees in music: Hanni Autere, Juulia Björn, Charlotta Hagfors, Emilia Kallonen, Amanda Kauranne, Ilona Korhonen, Emmi Kuittinen, Pia Rask, Ulla Silvennoinen, Anni Tolvanen, Mira Törmälä
 
 
-        Piot received its world premiere in June 2023 as a commissioned piece for Tampere Vocal Music Festival (Tampereen Sävel). In winter 2027, pihla folk will release the piece as an album, and also working as a manager.
+        Piot received its world premiere in June 2023 as a commissioned piece for Tampere Vocal Music Festival (Tampereen Sävel). In 2027, pihla folk will release the piece as an album, and also working as a manager.
       year: 2024-
     - photographer: Tatu Rouvinen
       status: ongoing
