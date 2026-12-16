@@ -2,6 +2,12 @@
 sections:
   - type: carousel
     carousel:
+      - image: /uploads/instapostaus1.jpg
+        alt: "Ilona Korhonen Ensemble: Piot"
+        photographer: Tatu Rouvinen
+      - image: /uploads/media/carousel/carousel-1.jpg
+        alt: Ilona Korhonen Ensemble - Piot
+        photographer: Maarit Kytöharju
       - image: /uploads/media/carousel/carousel-2.jpg
         alt: Laulettu Kalevala
         photographer: Tatu Rouvinen
@@ -14,21 +20,15 @@ sections:
       - image: /uploads/3levynkansi.jpg
         alt: Laulettu Kalevala 3/3
         photographer: Tatu Rouvinen
-      - image: /uploads/media/carousel/carousel-1.jpg
-        alt: Ilona Korhonen Ensemble - Piot
-        photographer: Maarit Kytöharju
-      - image: /uploads/media/carousel/carousel-3.jpg
-        alt: Mari Pääkkönen
-        photographer: Matti Kyllönen
-      - image: /uploads/img_3190.jpg
-        alt: Mari Pääkkönen
-        photographer: Åshild Wetterhus
       - image: /uploads/media/carousel/carousel-5.jpg
         alt: Mari Pääkkönen
         photographer: Erlend Štaub
-      - image: /uploads/instapostaus1.jpg
-        alt: "Ilona Korhonen Ensemble: Piot"
-        photographer: Tatu Rouvinen
+      - image: /uploads/img_3190.jpg
+        alt: Mari Pääkkönen
+        photographer: Åshild Wetterhus
+      - image: /uploads/media/carousel/carousel-3.jpg
+        alt: Mari Pääkkönen
+        photographer: Matti Kyllönen
   - type: audio
     audioFiles: []
   - type: videos
