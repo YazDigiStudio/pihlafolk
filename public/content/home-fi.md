@@ -35,7 +35,7 @@ sections:
 
 
 
-      **[Ilona Korhonen Ensemblen Piot](<>) on valmistumassa, ensimmäiset kuvat johdattavat sopivasti oikeaan tunnelmaan...**
+      **[Ilona Korhonen Ensemblen Piot](https://pihlafolk.netlify.app/tuotannot) on valmistumassa, ensimmäiset kuvat johdattavat sopivasti oikeaan tunnelmaan...**
     image: /uploads/instapostaus1.jpg
     maxTextLength: 3000
     photographer: Tatu Rouvinen
