@@ -29,11 +29,7 @@ sections:
 
 
 
-
-
       **[Ilona Korhonen Ensemblen](https://pihlafolk.netlify.app/tuotannot) pitopöytä on valmistumassa...**
-
-
 
 
       ## ***Iloista juhla-aikaa, joulua***
