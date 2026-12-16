@@ -27,7 +27,7 @@ ongoing:
         Ensemblen kaikki laulajat ovat ammattimuusikoita, kansanlaulajia, musiikin maistereita ja tohtoreita: Hanni Autere, Juulia Björn, Charlotta Hagfors, Emilia Kallonen, Anna E. Karvonen, Amanda Kauranne, Ilona Korhonen, Emmi Kuittinen, Pia Rask, Ulla Silvennoinen, Anni Tolvanen, Mira Törmälä
 
 
-        *Piot* sai kantaesityksensä Tampereen Sävel – kuoro- ja lauluyhtyetapahtuman tilausteoksena kesäkuussa 2023. Talvella 2027 pihla folk julkaisee teoksesta albumin, ja toimii myös yhtyeen managerina.
+        *Piot* sai kantaesityksensä Tampereen Sävel – kuoro- ja lauluyhtyetapahtuman tilausteoksena kesäkuussa 2023. Vuonna 2027 pihla folk julkaisee teoksesta albumin toimien samalla myös yhtyeen managerina.
       year: 2023-
     - photographer: Tatu Rouvinen
       status: ongoing
